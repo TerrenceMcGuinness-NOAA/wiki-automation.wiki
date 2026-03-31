@@ -1,8 +1,3 @@
 # Progress Report
 
-- **February 2026**:
-  * Refactor GitHub Copilot instructions in global-workflow to separate MCP-specific guidance into its own file with conditional loading.
-  * Develop documentation for global-workflow, including adding GitLab docs to read-the-docs, creating images for GitLab docs, and writing supplementary documentation on the setup and maintainability of the GitLab CI/CD framework.
-  * Enhance Rocoto performance analysis in global-workflow by adding plots and validation for Hera nightly CI, creating subdirectories for MACHINE_IDs, and generating additional charts for Gaea.
-  * Harden the GitLab runner launch script in global-workflow to achieve Jenkins parity, including passing --name to gitlab-runner register to set the runner name.
-  * Review and provide feedback on pull requests in global-workflow, including de-templating COM declarations.
+- **February 2026**: Merged a pull request that added MCP server integration instructions and updated guidance for GitHub Copilot by separating MCP-specific information into its own file. In global-workflow, continued work on several branches, including the addition of GitLab documentation to the read-the-docs and efforts to render an SVG file. Enhanced Rocoto performance analysis by adding validation for Hera nightly CI and creating additional charts for Gaea. Further developed the GitLab runner launch script to ensure parity with Jenkins by implementing necessary fixes. Opened multiple issues focused on testing the EIB MCP Gateway URL, refining AI instruction files for MCP tools, and improving documentation for the GitLab CI/CD framework and health check scripts for self-hosted GitLab Runners.
