@@ -4,6 +4,24 @@ Automatically generated daily activity summaries.
 
 ---
 
+## March 31, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4716](https://github.com/NOAA-EMC/global-workflow/pull/4716) | global-workflow | Fix nightly rename of finial directory path | 🟣 Merged |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4715](https://github.com/NOAA-EMC/global-workflow/issues/4715) | global-workflow | CI: Remove nightly workspace directory rename to fix path issue | ✅ Closed |
+
+### 💾 Work Summary
+Merged [#4716](https://github.com/NOAA-EMC/global-workflow/pull/4716) in global-workflow, addressing the nightly rename of the final directory path to ensure consistency in the GitLab CI pipeline. Fixed issues in the rocoto repository by modifying the DRYRUN constant in the bqserver to enable proper functionality for non-dryrun submissions. Implemented changes to avoid using a thread pool during the BQS submit in the rocoto repository, enhancing performance and reliability during execution.
+
+---
+
 ## March 30, 2026
 _Monday_
 
