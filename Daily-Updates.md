@@ -4,6 +4,28 @@ Automatically generated daily activity summaries.
 
 ---
 
+## April 3, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#125](https://github.com/christopherwharrop/rocoto/pull/125) | rocoto | Feature/dryrun nodaemon final | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| rocoto (feature/dryrun_nodaemon_final branch) | dryrun: short-circuit harvest_pending_jobids to skip DRb and DB mutation… · Update lib/workflowmgr/workflowengine.rb |
+
+
+### 💾 Work Summary
+Worked on the implementation of the `--dryrun` mode in the Rocoto repository, focusing on side-effect-free workflow validation. In the branch rocoto/feature/dryrun_nodaemon_final, short-circuited the `harvest_pending_jobids` function to bypass unnecessary DRb and database mutations, enhancing performance during dry runs. Updated the `lib/workflowmgr/workflowengine.rb` file to support these changes. An open pull request, [#125](https://github.com/christopherwharrop/rocoto/pull/125), reflects these modifications, aiming to streamline the workflow management process in Rocoto.
+
+---
+
 ## April 2, 2026
 _Thursday_
 
@@ -19,7 +41,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | rocoto (feature/dryrun_nodaemon_final branch) | test: add smoke test runner with PASS/FAIL reporting · Update test/run_smoke.sh |
-
 
 ### 💾 Work Summary
 Worked on the implementation of a smoke test runner with PASS/FAIL reporting in the branch rocoto/feature/dryrun_nodaemon_final within the [christopherwharrop/rocoto](https://github.com/christopherwharrop/rocoto) repository. Updated the test/run_smoke.sh script to enhance functionality and ensure accurate reporting of test results. Additionally, committed changes to the same script to refine its performance. Progress continued on the open pull request [#125](https://github.com/christopherwharrop/rocoto/pull/125), focusing on the `--dryrun` mode for side-effect-free workflow validation, which aims to improve the testing process and reliability of the workflow.
