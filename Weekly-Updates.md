@@ -4,6 +4,26 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of March 30–3, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4716](https://github.com/NOAA-EMC/global-workflow/pull/4716) | global-workflow | Fix nightly rename of finial directory path | 🟣 Merged |
+| [#125](https://github.com/christopherwharrop/rocoto/pull/125) | rocoto | Feature/dryrun nodaemon final | 🟢 Open |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| rocoto (feature/dryrun_nodaemon_final branch) | Address PR review: make dryrun truly side-effect-free · restored arg parcing for --dryrun · two more PR suggestions for hardinging dryrun option state |
+
+
+### 💾 Work Summary
+Merged [#4716](https://github.com/NOAA-EMC/global-workflow/pull/4716) in global-workflow, fixing the nightly rename of the final directory path. Continued work on the branch rocoto/feature/dryrun_nodaemon_final in rocoto, addressing PR review comments to ensure the `--dryrun` mode is truly side-effect-free, restoring argument parsing for `--dryrun`, and implementing additional suggestions for hardening the dryrun option state. Added a smoke test runner with PASS/FAIL reporting to enhance testing capabilities. Reviewed [#125](https://github.com/christopherwharrop/rocoto/pull/125) in rocoto, providing comments to guide further development.
+
+---
+
 ## Week of March 23–27, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +37,6 @@ _Automatically maintained log of weekly GitHub activity._
 | Branch | Work Description |
 |--------|------------------|
 | `global-workflow/fix_nightly_rename` | CI: Remove nightly workspace directory rename (#368) · Revert gitlab_documentation changes from fe77c911 |
-
 
 ### 💾 Work Summary
 - I worked on the PR [#124](https://github.com/christopherwharrop/rocoto/pull/124) in rocoto, addressing comments and fixing the NameError crash in the daemon by adding a DRYRUN constant to the rocotoserver.  
