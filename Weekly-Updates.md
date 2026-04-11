@@ -4,6 +4,17 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of April 6–10, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+_No pull requests this week._
+
+### 💾 Work Summary
+Worked on the [interactive_session] branch to address connectivity issues by hardcoding the IP address in both the session_runner and script_submitter subworkflows. Implemented a solution to bypass the stale PW resource cache by hardcoding the controller IP. Added pre-flight fixes for KasmVNC to ensure compatibility with OpenSSL 3.5.x and updated the workflow to point to the EIB fork. Focused on enhancing the stability and performance of the interactive session environment, ensuring a smoother user experience.
+
+---
+
 ## Week of March 30–3, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +28,6 @@ _Automatically maintained log of weekly GitHub activity._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | rocoto (feature/dryrun_nodaemon_final branch) | Address PR review: make dryrun truly side-effect-free · restored arg parcing for --dryrun · two more PR suggestions for hardinging dryrun option state |
-
 
 ### 💾 Work Summary
 Merged [#4716](https://github.com/NOAA-EMC/global-workflow/pull/4716) in global-workflow, fixing the nightly rename of the final directory path. Continued work on the branch rocoto/feature/dryrun_nodaemon_final in rocoto, addressing PR review comments to ensure the `--dryrun` mode is truly side-effect-free, restoring argument parsing for `--dryrun`, and implementing additional suggestions for hardening the dryrun option state. Added a smoke test runner with PASS/FAIL reporting to enhance testing capabilities. Reviewed [#125](https://github.com/christopherwharrop/rocoto/pull/125) in rocoto, providing comments to guide further development.
