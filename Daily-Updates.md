@@ -4,6 +4,20 @@ Automatically generated daily activity summaries.
 
 ---
 
+## April 14, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Bypassed the nginx proxy in the interactive_session branch, allowing KasmVNC to serve plain HTTP directly on service_port. This change aimed to streamline the connection process for users, enhancing the overall performance and accessibility of the service. The modification was committed to the interactive_session branch, ensuring that future deployments would benefit from this improvement.
+
+---
+
 ## April 13, 2026
 _Monday_
 
