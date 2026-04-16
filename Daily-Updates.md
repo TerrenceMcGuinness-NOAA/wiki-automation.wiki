@@ -4,6 +4,22 @@ Automatically generated daily activity summaries.
 
 ---
 
+## April 15, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4576](https://github.com/NOAA-EMC/global-workflow/pull/4576) | global-workflow | Gitlab documentation | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Merged PR [#4576](https://github.com/NOAA-EMC/global-workflow/pull/4576) in global-workflow, which added comprehensive GitLab CI/CD pipeline documentation to a new ReadTheDocs page. Updated the interactive_session branch to reflect changes in the IP. In the global-workflow repository, removed the CTest workflow from the CI/CD documentation and referenced existing content in testing.rst. Eliminated the host matrix from the documentation to streamline the CI/CD process. Added the 'skip_ci_on_host' feature in the CI/CD documentation to enhance clarity and usability for users.
+
+---
+
 ## April 14, 2026
 _Tuesday_
 
