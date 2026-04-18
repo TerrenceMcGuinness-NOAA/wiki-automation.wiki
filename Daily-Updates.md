@@ -4,6 +4,22 @@ Automatically generated daily activity summaries.
 
 ---
 
+## April 17, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4795](https://github.com/NOAA-EMC/global-workflow/pull/4795) | global-workflow | Update HPC Account for CI/CI from fv3-cpu to hfv3gfs for Ursa | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Merged [#4795](https://github.com/NOAA-EMC/global-workflow/pull/4795) in global-workflow, updating the default `HPC_ACCOUNT` for Ursa CI/CD from `fv3-cpu` to `hfv3gfs` by modifying the configuration in `config.ursa`. Reviewed [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) in global-workflow, providing comments on the addition of informative error messages to all `err_exit` calls.
+
+---
+
 ## April 16, 2026
 _Thursday_
 
@@ -19,7 +35,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (update_hpcaccount_ursa branch) | changed HPC Account for CI/CI from fv3-cpu to hfv3gfs for Ursa |
-
 
 ### 💾 Work Summary
 Updated the default `HPC_ACCOUNT` for Ursa CI/CD from `fv3-cpu` to `hfv3gfs` in the global-workflow repository. This change involved modifying the `config.ursa` file to reflect the new account setting. Committed the changes to the branch global-workflow/update_hpcaccount_ursa and opened a pull request, [#4795](https://github.com/NOAA-EMC/global-workflow/pull/4795), to facilitate review and integration of the updates.
