@@ -4,6 +4,26 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of April 13–17, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4795](https://github.com/NOAA-EMC/global-workflow/pull/4795) | global-workflow | Update HPC Account for CI/CI from fv3-cpu to hfv3gfs for Ursa | 🟣 Merged |
+| [#4576](https://github.com/NOAA-EMC/global-workflow/pull/4576) | global-workflow | Gitlab documentation | 🟣 Merged |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (update_hpcaccount_ursa branch) | changed HPC Account for CI/CI from fv3-cpu to hfv3gfs for Ursa |
+
+
+### 💾 Work Summary
+Merged changes in [global-workflow] to update the default `HPC_ACCOUNT` for Ursa CI/CD from `fv3-cpu` to `hfv3gfs`, modifying the configuration in `config.ursa`. Completed the addition of comprehensive GitLab CI/CD pipeline documentation, enhancing the ReadTheDocs page for global-workflow. Continued work in the branch global-workflow/update_hpcaccount_ursa to finalize the HPC account update for Ursa. Reviewed several pull requests, including [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) for informative error messages in err_exit calls, [#125]() for rocoto, and [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) to eliminate wave postprocessing warnings.
+
+---
+
 ## Week of April 6–10, 2026
 _Automatically maintained log of weekly GitHub activity._
 
