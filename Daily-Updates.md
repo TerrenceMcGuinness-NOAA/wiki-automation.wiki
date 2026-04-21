@@ -4,6 +4,30 @@ Automatically generated daily activity summaries.
 
 ---
 
+## April 20, 2026
+_Monday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#125](https://github.com/christopherwharrop/rocoto/pull/125) | rocoto | Feature/dryrun nodaemon final | 🟢 Open |
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4687](https://github.com/NOAA-EMC/global-workflow/issues/4687) | global-workflow | Maintain Functional CTests inline with BASE_IC outside of PR platform configuration | ✅ Closed |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| rocoto (feature/dryrun_nodaemon_final branch) | Dryrun: log-semantics polish per PR #125 review |
+
+
+### 💾 Work Summary
+Worked on the feature for the `--dryrun` mode in the [christopherwharrop/rocoto](https://github.com/christopherwharrop/rocoto) repository, focusing on a side-effect-free workflow preview. Submitted a pull request, [#125](https://github.com/christopherwharrop/rocoto/pull/125), to merge changes from branch `feature/dryrun_nodaemon_final` into `develop`. Enhanced log semantics based on feedback received during the PR review process. Continued polishing the log-semantics in the in-progress work on branch `rocoto/feature/dryrun_nodaemon_final`, ensuring clarity and consistency in the logging output for the dry run functionality.
+
+---
+
 ## April 17, 2026
 _Friday_
 
