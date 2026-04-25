@@ -4,6 +4,25 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of April 20–24, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#125](https://github.com/christopherwharrop/rocoto/pull/125) | rocoto | Feature/dryrun nodaemon final | 🟣 Merged |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| rocoto (feature/dryrun_nodaemon_final branch) | Dryrun: log-semantics polish per PR #125 review · Update lib/workflowmgr/workflowengine.rb · reverse erroneous return suggesgted by copilot in workflowengine.rb |
+
+
+### 💾 Work Summary
+Merged the feature branch [#125](https://github.com/christopherwharrop/rocoto/pull/125) into develop in the rocoto repository, implementing a `--dryrun` mode for a side-effect-free workflow preview. In-progress work on the rocoto/feature/dryrun_nodaemon_final branch involved polishing log semantics based on PR #125 review feedback, updating lib/workflowmgr/workflowengine.rb, and reversing an erroneous return suggested by Copilot in workflowengine.rb. Reviewed PR [#125](https://github.com/christopherwharrop/rocoto/pull/125) and provided comments to enhance the overall implementation and address any potential issues.
+
+---
+
 ## Week of April 13–17, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -17,7 +36,6 @@ _Automatically maintained log of weekly GitHub activity._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (update_hpcaccount_ursa branch) | changed HPC Account for CI/CI from fv3-cpu to hfv3gfs for Ursa |
-
 
 ### 💾 Work Summary
 Merged changes in [global-workflow] to update the default `HPC_ACCOUNT` for Ursa CI/CD from `fv3-cpu` to `hfv3gfs`, modifying the configuration in `config.ursa`. Completed the addition of comprehensive GitLab CI/CD pipeline documentation, enhancing the ReadTheDocs page for global-workflow. Continued work in the branch global-workflow/update_hpcaccount_ursa to finalize the HPC account update for Ursa. Reviewed several pull requests, including [#4793](https://github.com/NOAA-EMC/global-workflow/pull/4793) for informative error messages in err_exit calls, [#125]() for rocoto, and [#4752](https://github.com/NOAA-EMC/global-workflow/pull/4752) to eliminate wave postprocessing warnings.
