@@ -4,6 +4,28 @@ Automatically generated daily activity summaries.
 
 ---
 
+## April 29, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4865](https://github.com/NOAA-EMC/global-workflow/pull/4865) | global-workflow | Hotfix pipeline clone pr | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (fix/pipeline_clone_pr branch) | CI: pin branch upstream to NOAA-EMC after gh pr checkout · CI: shorten workaround comment block |
+
+
+### 💾 Work Summary
+Fixed intermittent GitLab CI build failures in global-workflow related to the pipeline clone process by addressing issues with `git submodule update --init --recursive`. Worked on branch global-workflow/fix/pipeline_clone_pr to pin the upstream branch to NOAA-EMC after checking out the pull request and to shorten the workaround comment block. Reviewed pull request [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856) which aimed to reduce debug output from the logit decorator, providing feedback in the comments.
+
+---
+
 ## April 28, 2026
 _Tuesday_
 
