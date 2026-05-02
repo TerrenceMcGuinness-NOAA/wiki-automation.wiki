@@ -4,6 +4,25 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of April 27–1, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4865](https://github.com/NOAA-EMC/global-workflow/pull/4865) | global-workflow | Hotfix pipeline clone pr | 🟣 Merged |
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (fix/pipeline_clone_pr branch) | CI: pin branch upstream to NOAA-EMC after gh pr checkout · CI: shorten workaround comment block |
+
+
+### 💾 Work Summary
+Merged [#4865](https://github.com/NOAA-EMC/global-workflow/pull/4865) in global-workflow, addressing intermittent GitLab CI build failures related to `git submodule update --init --recursive`. Worked on the branch global-workflow/fix/pipeline_clone_pr, focusing on pinning the upstream branch to NOAA-EMC after executing `gh pr checkout` and shortening the workaround comment block. Reviewed and approved [#4873]() in global-workflow, while providing comments on [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856), which aimed to reduce debug output from the logit decorator.
+
+---
+
 ## Week of April 20–24, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -16,7 +35,6 @@ _Automatically maintained log of weekly GitHub activity._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | rocoto (feature/dryrun_nodaemon_final branch) | Dryrun: log-semantics polish per PR #125 review · Update lib/workflowmgr/workflowengine.rb · reverse erroneous return suggesgted by copilot in workflowengine.rb |
-
 
 ### 💾 Work Summary
 Merged the feature branch [#125](https://github.com/christopherwharrop/rocoto/pull/125) into develop in the rocoto repository, implementing a `--dryrun` mode for a side-effect-free workflow preview. In-progress work on the rocoto/feature/dryrun_nodaemon_final branch involved polishing log semantics based on PR #125 review feedback, updating lib/workflowmgr/workflowengine.rb, and reversing an erroneous return suggested by Copilot in workflowengine.rb. Reviewed PR [#125](https://github.com/christopherwharrop/rocoto/pull/125) and provided comments to enhance the overall implementation and address any potential issues.
