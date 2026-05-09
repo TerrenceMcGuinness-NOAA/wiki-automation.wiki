@@ -4,6 +4,17 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of May 4–8, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+_No pull requests this week._
+
+### 💾 Work Summary
+Reviewed PR [#4901](https://github.com/NOAA-EMC/global-workflow/pull/4901) in the global-workflow repository, which proposed adding a button to auto-launch CI on GitLab for Derecho. Provided feedback on implementation details and usability considerations to enhance the user experience. Engaged in discussions regarding the integration of CI features, emphasizing the importance of seamless workflows for developers. Contributed to refining the approach to ensure alignment with project standards and best practices.
+
+---
+
 ## Week of April 27–1, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -16,7 +27,6 @@ _Automatically maintained log of weekly GitHub activity._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (fix/pipeline_clone_pr branch) | CI: pin branch upstream to NOAA-EMC after gh pr checkout · CI: shorten workaround comment block |
-
 
 ### 💾 Work Summary
 Merged [#4865](https://github.com/NOAA-EMC/global-workflow/pull/4865) in global-workflow, addressing intermittent GitLab CI build failures related to `git submodule update --init --recursive`. Worked on the branch global-workflow/fix/pipeline_clone_pr, focusing on pinning the upstream branch to NOAA-EMC after executing `gh pr checkout` and shortening the workaround comment block. Reviewed and approved [#4873]() in global-workflow, while providing comments on [#4856](https://github.com/NOAA-EMC/global-workflow/pull/4856), which aimed to reduce debug output from the logit decorator.
