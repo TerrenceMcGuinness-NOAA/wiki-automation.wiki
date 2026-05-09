@@ -4,6 +4,20 @@ Automatically generated daily activity summaries.
 
 ---
 
+## May 8, 2026
+_Friday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+Reviewed PR [#4901](https://github.com/NOAA-EMC/global-workflow/pull/4901) in global-workflow, which proposed adding a button to auto-launch CI on GitLab on Derecho. Provided feedback on the implementation details and suggested improvements to enhance usability and integration with existing workflows. Focused on ensuring that the new feature aligns with the project's overall goals and maintains code quality standards.
+
+---
+
 ## May 7, 2026
 _Thursday_
 
