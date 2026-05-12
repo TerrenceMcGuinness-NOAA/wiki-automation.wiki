@@ -4,6 +4,23 @@ Automatically generated daily activity summaries.
 
 ---
 
+## May 11, 2026
+_Monday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4221](https://github.com/NOAA-EMC/global-workflow/issues/4221) | global-workflow | Complete internal review process with Rocoto updates and get approval to merge with its develop branch `CI/CD` `triage` | ✅ Closed |
+| [#3409](https://github.com/NOAA-EMC/global-workflow/issues/3409) | global-workflow | Move emcbot authentication TOKEN into a GitHub Actions Secret `CI/CD` | 🟢 Open |
+
+### 💾 Work Summary
+Reviewed PR [#4864](https://github.com/NOAA-EMC/global-workflow/pull/4864) in the global-workflow repository, focusing on updates for MOM6 logging. Provided comments on the proposed changes, emphasizing the importance of maintaining clear and efficient logging practices for better debugging and performance monitoring. Engaged in discussions regarding the implementation details and potential impacts on existing functionality, ensuring alignment with project standards and goals.
+
+---
+
 ## May 8, 2026
 _Friday_
 
