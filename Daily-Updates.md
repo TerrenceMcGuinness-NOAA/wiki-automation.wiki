@@ -4,6 +4,28 @@ Automatically generated daily activity summaries.
 
 ---
 
+## May 12, 2026
+_Tuesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912) | global-workflow | [hotfix] Reverse the order of discovery for gh in pipeline | 🟢 Open |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (hotfox/gh_pipeline_discover_order branch) | revesre the order of discovery for gh in pipeline to fist pickup from ~/… |
+
+
+### 💾 Work Summary
+Worked on reversing the order of discovery for the GitHub CLI (`gh`) binary in the GitLab CI pipeline within the global-workflow repository. Created a pull request, [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912), to implement a hotfix that prioritizes the user-local `gh` binary from `~/bin/gh` over the system PATH, avoiding the spackstack version. Continued development on the branch global-workflow/hotfox/gh_pipeline_discover_order to finalize this change, ensuring that the pipeline utilizes the correct version of the `gh` binary for improved functionality.
+
+---
+
 ## May 11, 2026
 _Monday_
 
