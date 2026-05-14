@@ -4,6 +4,28 @@ Automatically generated daily activity summaries.
 
 ---
 
+## May 13, 2026
+_Wednesday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912) | global-workflow | [hotfix] Reverse the order of discovery for gh in pipeline | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (hotfox/gh_pipeline_discover_order branch) | Potential fix for pull request finding |
+
+
+### 💾 Work Summary
+Merged pull request [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912) in global-workflow, which reversed the order of discovery for the GitHub CLI (`gh`) binary in the GitLab CI pipeline. This hotfix ensures that the user-local `gh` binary is preferred over the system PATH, improving consistency in the pipeline execution. Continued work on branch global-workflow/hotfox/gh_pipeline_discover_order to explore potential fixes for issues related to pull request finding, aiming to enhance the overall functionality and reliability of the CI process.
+
+---
+
 ## May 12, 2026
 _Tuesday_
 
@@ -19,7 +41,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (hotfox/gh_pipeline_discover_order branch) | revesre the order of discovery for gh in pipeline to fist pickup from ~/… |
-
 
 ### 💾 Work Summary
 Worked on reversing the order of discovery for the GitHub CLI (`gh`) binary in the GitLab CI pipeline within the global-workflow repository. Created a pull request, [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912), to implement a hotfix that prioritizes the user-local `gh` binary from `~/bin/gh` over the system PATH, avoiding the spackstack version. Continued development on the branch global-workflow/hotfox/gh_pipeline_discover_order to finalize this change, ensuring that the pipeline utilizes the correct version of the `gh` binary for improved functionality.
