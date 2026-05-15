@@ -4,6 +4,20 @@ Automatically generated daily activity summaries.
 
 ---
 
+## May 14, 2026
+_Thursday_
+
+### 🔀 Pull Requests
+_No pull request activity for this date._
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 💾 Work Summary
+_No activity recorded for May 14, 2026._
+
+---
+
 ## May 13, 2026
 _Wednesday_
 
@@ -19,7 +33,6 @@ _No issue activity for this date._
 | Repository (branch) | Work Description |
 |---------------------|------------------|
 | global-workflow (hotfox/gh_pipeline_discover_order branch) | Potential fix for pull request finding |
-
 
 ### 💾 Work Summary
 Merged pull request [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912) in global-workflow, which reversed the order of discovery for the GitHub CLI (`gh`) binary in the GitLab CI pipeline. This hotfix ensures that the user-local `gh` binary is preferred over the system PATH, improving consistency in the pipeline execution. Continued work on branch global-workflow/hotfox/gh_pipeline_discover_order to explore potential fixes for issues related to pull request finding, aiming to enhance the overall functionality and reliability of the CI process.
