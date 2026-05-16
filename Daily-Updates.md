@@ -4,6 +4,28 @@ Automatically generated daily activity summaries.
 
 ---
 
+## May 15, 2026
+_Friday_
+
+### 🔀 Pull Requests
+| # | Repository | Title | Status |
+|---|------------|-------|--------|
+| [#4919](https://github.com/NOAA-EMC/global-workflow/pull/4919) | global-workflow | HOTFIX outputs to see why wrong gh being used on Derecho | 🟣 Merged |
+
+### 🐛 Issues
+_No issue activity for this date._
+
+### 🌿 Work in Progress
+| Repository (branch) | Work Description |
+|---------------------|------------------|
+| global-workflow (hotfix/debug_output_gh branch) | added debug echo outputs to fix wrong gh being used on Dercho |
+
+
+### 💾 Work Summary
+Merged pull request [#4919](https://github.com/NOAA-EMC/global-workflow/pull/4919) in global-workflow, which added debug output to the `before_script` GitHub CLI setup block in `.gitlab-ci.yml` to assist in troubleshooting the incorrect GitHub CLI being used on Derecho. Worked on branch global-workflow/hotfix/debug_output_gh, where debug echo outputs were added to further investigate the issue with the wrong GitHub CLI. This work aimed to enhance the debugging capabilities within the GitLab pipeline, ensuring correct functionality and improving overall workflow reliability.
+
+---
+
 ## May 14, 2026
 _Thursday_
 
