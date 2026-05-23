@@ -4,6 +4,17 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of May 18–22, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+_No pull requests this week._
+
+### 💾 Work Summary
+No activity was recorded for the week of May 18–May 22, 2026.
+
+---
+
 ## Week of May 11–15, 2026
 _Automatically maintained log of weekly GitHub activity._
 
@@ -18,7 +29,6 @@ _Automatically maintained log of weekly GitHub activity._
 |---------------------|------------------|
 | global-workflow (hotfix/debug_output_gh branch) | added debug echo outputs to fix wrong gh being used on Dercho |
 | global-workflow (hotfox/gh_pipeline_discover_order branch) | revesre the order of discovery for gh in pipeline to fist pickup from ~/… · Potential fix for pull request finding |
-
 
 ### 💾 Work Summary
 Merged two hotfix pull requests in the global-workflow repository, addressing issues with the GitHub CLI (`gh`) used in the GitLab CI pipeline. Added debug output to the `before_script` section in `.gitlab-ci.yml` to aid in troubleshooting the incorrect `gh` being utilized during the Derecho process. Reversed the discovery order for the `gh` binary to prioritize the user-local version over the system PATH. In-progress work included enhancements in the global-workflow repository, with a branch focused on adding debug echo outputs and another aimed at adjusting the discovery order for the `gh` binary to ensure the correct version is used. Reviewed and commented on pull requests [#4912](https://github.com/NOAA-EMC/global-workflow/pull/4912) and [#4864](https://github.com/NOAA-EMC/global-workflow/pull/4864).
