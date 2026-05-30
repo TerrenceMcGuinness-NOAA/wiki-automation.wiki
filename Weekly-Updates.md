@@ -4,6 +4,17 @@ Weekly narrative summaries of work activity.
 
 ---
 
+## Week of May 25–29, 2026
+_Automatically maintained log of weekly GitHub activity._
+
+### 🔀 Pull Requests
+_No pull requests this week._
+
+### 💾 Work Summary
+No activity was recorded for the week of May 25–May 29, 2026.
+
+---
+
 ## Week of May 18–22, 2026
 _Automatically maintained log of weekly GitHub activity._
 
